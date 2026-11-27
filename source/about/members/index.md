@@ -41,6 +41,7 @@ Many thanks to all of our sponsors that make the work of ISDCF possible!
 
 | Name | Organization |
 | --- | --- |
+| Adam Pongracz | |
 | Andrew Takigawa | HELLO! MOVIE Inc. |
 | Aram Lecis | |
 | Arran Corbett | FooEngine |
@@ -48,6 +49,7 @@ Many thanks to all of our sponsors that make the work of ISDCF possible!
 | Brian Vessa | |
 | Geoff Burdick | |
 | Harold Hallikainen | |
+| Henne Verhoef | From The Dutch |
 | James Gardiner | |
 | Jim Helman | |
 | Mark Collins | Collins Theatre Systems LLC |
