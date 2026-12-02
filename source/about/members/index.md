@@ -52,6 +52,7 @@ Many thanks to all of our sponsors that make the work of ISDCF possible!
 | Henne Verhoef | From The Dutch |
 | James Gardiner | |
 | Jim Helman | |
+| Julian Pinn | Julian Pinn Europe SAS |
 | Mark Collins | Collins Theatre Systems LLC |
 | Martina Berger | |
 | Nick Davey | |
